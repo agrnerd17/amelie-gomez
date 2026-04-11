@@ -19,9 +19,9 @@ I’m a Software Engineer in Test who enjoys building reliable systems and explo
 ---
 
 ## 🌐 Links
-- 📄 Resume: *(add link here)*  
+- 📄 Resume: *(editing/in-progress)*  
 - 💼 LinkedIn: https://linkedin.com/in/amelie-gomez  
-- 🧠 Portfolio: *Coming soon*  
+- 🧠 Portfolio: https://amelie-gomez-2026.netlify.app/  
 
 ---
 
